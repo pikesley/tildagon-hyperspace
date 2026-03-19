@@ -1,3 +1,3 @@
-# Skellington
+# Hyperspace
 
-* run `python scripts/replace_skellington.py`
+* run `python scripts/replace_hyperspace.py`

@@ -1,5 +1,5 @@
 {
-    "name": "Skellington",
-    "path": "apps.skellington.app",
-    "callable": "Skellington"
+    "name": "Hyperspace",
+    "path": "apps.hyperspace.app",
+    "callable": "Hyperspace"
   }

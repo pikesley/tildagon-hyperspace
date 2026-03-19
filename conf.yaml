@@ -1,0 +1,4 @@
+z-range: [500, 800]
+speed : 50
+stars: 50
+led-brightness: 0.5
