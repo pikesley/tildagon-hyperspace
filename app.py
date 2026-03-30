@@ -41,7 +41,12 @@ class Hyperspace(app.App):
     def draw(self, ctx):
         """Draw."""
         self.overlays = []
-        self.overlays.append(Background(colour=(0, 0, 0), opacity=0.4))
+        self.overlays.append(
+            Background(
+                inner_colour=rgb_from_hue(self.hue),
+                outer_colour=(0, 0, 0),
+            )
+        )
 
         for star in self.stars:
             self.overlays.append(star)
