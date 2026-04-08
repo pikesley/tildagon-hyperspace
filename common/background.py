@@ -11,8 +11,6 @@ class Background:
         """Draw ourself."""
         ctx.radial_gradient(0, 0, 0, 0, 0, 120)
 
-        print(self.inner_colour, self.opacity)
-        print(self.outer_colour, self.opacity)
         ctx.add_stop(0.0, self.inner_colour, self.opacity)
         ctx.add_stop(0.5, self.outer_colour, self.opacity)
 
